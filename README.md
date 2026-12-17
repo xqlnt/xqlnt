@@ -6,11 +6,11 @@
 
 I am a student who's interested in programming, electronics and engineering.
 
-I enjoy undestanding and studying how things work, experimenting  with the new technologies nd developing personal projects
+I enjoy understanding and studying how things work, experimenting with new technologies, and developing personal projects.
 
 ## Currently Learning
 
-- Html, CSS, JavaScript and PHP
+- HTML, CSS, JavaScript and PHP
 - Python
 - C/C++
 - Linux and Git
@@ -28,8 +28,8 @@ I enjoy undestanding and studying how things work, experimenting  with the new t
 
 | Project | Description |
 |---------|-------------|
-| xqlnt-Web | Personal porifolio website |
-| DEV-USB | Portable developer envoriment |
+| xqlnt-Web | Personal portfolio website |
+| DEV-USB | Portable developer environment |
 
 ## Contact
 
@@ -37,8 +37,6 @@ I enjoy undestanding and studying how things work, experimenting  with the new t
 - Please read [No Hello](https://nohello.net/) before contacting me.
 
 ```bash
-
 visitor@xqlnt:~$ echo "Hello, world!"
 Hello, world!
-
 ```

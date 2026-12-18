@@ -30,6 +30,7 @@ I enjoy understanding and studying how things work, experimenting with new techn
 |---------|-------------|
 | xqlnt-Web | Personal portfolio website |
 | DEV-USB | Portable developer environment |
+| xOS | An OS made from scratch |
 
 ## Contact
 
